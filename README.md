@@ -28,7 +28,11 @@
 
 ### 👨‍💻&nbsp;About Me
 
-- 🤔 &nbsp; i'm Selim Dawa from Syria <img src="https://camo.githubusercontent.com/d4555dd65f571d1a6e6ef3ab06289f7118987e40774359da98bf7a9dad80ce8c/68747470733a2f2f7777772e69636f6e7061636b732e6e65742f69636f6e732f667265652d69636f6e732d372f667265652d6e65772d73797269612d666c61672d63697263756c61722d726f756e642d69636f6e2d32343636372e706e67" width="18"/> I've <img src="https://png.pngtree.com/png-clipart/20240701/original/pngtree-golden-colour-number-28-png-image_15462158.png" width="18"/>
+- 🤔 &nbsp; i'm Selim Dawa from Syria <img
+    src="https://www.iconpacks.net/icons/free-icons-7/free-new-syria-flag-circular-round-icon-24667.png"
+    width="18"
+    alt="Syria Flag"
+/> I've <img src="https://png.pngtree.com/png-clipart/20240701/original/pngtree-golden-colour-number-28-png-image_15462158.png" width="18"/>
 - 🎓 &nbsp; I studied programming from YouTube, Apps & [Gammal Tech](https://www.gammal.tech)
 - 💼 &nbsp; I'm looking for a job {Remote, Full-Part time}
 - 🌱 &nbsp; Learn more about Compose, Jetpack, Library Design, Rome, Firebase & Cloudinary
@@ -36,8 +40,20 @@
  ---
  
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ouuan.vercel.app/api/top-langs?username=selimdawa&layout=compact&theme=github_dark&langs_count=8">
-    <img align="right" width="35%" src="https://github-readme-stats-ouuan.vercel.app/api?username=selimdawa&show_icons=true">
+    <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-readme-stats.vercel.app/api/top-langs?username=selimdawa&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&border_color=333333&hide_border=false"
+    >
+    <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://github-readme-stats.vercel.app/api/top-langs?username=selimdawa&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=000000&text_color=000000&border_color=DDDDDD&hide_border=false"
+    >
+    <img
+        align="right"
+        width="35%"
+        src="https://github-readme-stats.vercel.app/api/top-langs?username=selimdawa&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=000000&text_color=000000&border_color=DDDDDD"
+        alt="Top Languages"
+    >
 </picture>
 
 ### 🛠️ Tech Stack
