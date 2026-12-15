@@ -10,8 +10,20 @@
 [![committers.top badge](https://user-badge.committers.top/syria/selimdawa.svg)](https://user-badge.committers.top/syria/selimdawa)
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ouuan.vercel.app/api?username=selimdawa&theme=github_dark">
-    <img align="right" width="50%" src="https://github-readme-stats-ouuan.vercel.app/api?username=selimdawa&show_icons=true">
+    <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-readme-stats.vercel.app/api?username=selimdawa&show_icons=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=333333&hide_border=false"
+    >
+    <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://github-readme-stats.vercel.app/api?username=selimdawa&show_icons=true&bg_color=FFFFFF&title_color=000000&text_color=000000&icon_color=000000&border_color=DDDDDD&hide_border=false"
+    >
+    <img
+        align="right"
+        width="50%"
+        src="https://github-readme-stats.vercel.app/api?username=selimdawa&show_icons=true&bg_color=FFFFFF&title_color=000000&text_color=000000&icon_color=000000&border_color=DDDDDD"
+        alt="GitHub Stats"
+    >
 </picture>
 
 ### 👨‍💻&nbsp;About Me
